@@ -1,0 +1,23 @@
+{
+  "id": "chittersynapse",
+  "name": "ChitterSynapse",
+  "version": "1.0.0",
+  "description": "A unified command hub for your game libraries, storefront installs, Minecraft instances, and modpack workflows inside ChitterSync.",
+  "icon": "CS",
+  "author": "ChitterSync Studios",
+  "sizeMB": 41,
+  "tags": ["games", "launcher", "minecraft", "mods", "library-management"],
+  "official": true,
+  "recommended": true,
+  "offlineSupport": true,
+  "estimatedStorageMB": 382,
+  "installedStorageMB": {
+    "app": 41,
+    "data": 341
+  },
+  "kind": "app",
+  "source": "ecosystem",
+  "publisher": "ChitterSync Studios",
+  "downloadUrl": "https://cdn.chittersync.com/modules/chittersynapse/latest.zip",
+  "checksumSha256": "4d1519b3b3d598513fe1c29751efdb7a59b6a7cd8ea5f44f160202f3e7a87316"
+}
